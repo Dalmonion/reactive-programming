@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: reactiveprogramming
+
+  mongodb:
+    host: localhost
+    port: 27017
+    username: root
+    password: pwd
+    authentication-database: admin
+    database: users
